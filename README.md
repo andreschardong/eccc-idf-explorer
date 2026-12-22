@@ -7,7 +7,7 @@ An interactive map and chart viewer for Environment and Climate Change Canada's 
 **intensity-duration-frequency (IDF)** data: **release 3.40**, 751 stations, 5 minute to 24 hour
 storms, 2- to 200-year return periods.
 
-**[Open the explorer](https://eccc-idf-explorer.andreschardong.workers.dev)**
+**[Open the explorer](https://eccc-idf-explorer.andreschardong.com)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/explorer-dark.png">
@@ -70,7 +70,7 @@ npm run dev        # http://localhost:5173
 ## Publish
 
 The explorer is served by a Cloudflare Worker with static assets, the same way as
-[andreschardong.com](https://andreschardong.com), at https://eccc-idf-explorer.andreschardong.workers.dev.
+[andreschardong.com](https://andreschardong.com), at https://eccc-idf-explorer.andreschardong.com.
 
 ```sh
 cd site

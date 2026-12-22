@@ -1,10 +1,12 @@
 // Cloudflare Worker serving the built explorer as static assets, like andreschardong.com does.
-// Published at https://eccc-idf-explorer.andreschardong.workers.dev
+// Published at https://eccc-idf-explorer.andreschardong.com
 // Deploy with: npm run deploy
 {
   "name": "eccc-idf-explorer",
   "compatibility_date": "2026-11-03",
+  // The first address stays on, so links already shared keep working; the canonical tag names the one above.
   "workers_dev": true,
+  "routes": [{ "pattern": "eccc-idf-explorer.andreschardong.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist"
   }
