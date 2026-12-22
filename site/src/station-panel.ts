@@ -78,7 +78,9 @@ export function createStationPanel({
           h('span', { class: 'pick-name' }, `${prettyName(s.name)}, ${s.province}`),
           h('span', { class: 'pick-meta' }, meta(s))))));
     const years = index.map((s) => s.years);
-    clear(emptyRoot).append(h('div', { class: 'pane-section empty' },
+    // The introduction below this view is part of index.html and stays; only the view itself is rebuilt.
+    emptyRoot.querySelector('.empty')?.remove();
+    emptyRoot.prepend(h('div', { class: 'pane-section empty' },
       h('h2', {}, 'Rainfall design values for Canadian stations'),
       h('p', {}, 'Pick a station on the map, or search for one by name or climate ID, to see its intensity-duration-frequency curves, tables and annual maxima.'),
       h('p', { class: 'stat-line' }, `${index.length} stations · ${Math.min(...years)} to ${Math.max(...years)} years of record · ECCC release ${dataset.release}`),

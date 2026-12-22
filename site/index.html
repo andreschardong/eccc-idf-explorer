@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ECCC Rainfall IDF Explorer</title>
   <meta name="description" content="Browse Environment and Climate Change Canada's rainfall intensity-duration-frequency (IDF) curves for 751 stations, release 3.40. Map, curves, tables, calculator and CSV download.">
+  <link rel="canonical" href="https://eccc-idf-explorer.andreschardong.workers.dev/">
   <meta name="color-scheme" content="light dark">
   <meta property="og:title" content="ECCC Rainfall IDF Explorer">
   <meta property="og:description" content="Rainfall intensity-duration-frequency curves for 751 Canadian stations (ECCC release 3.40).">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eccc-idf-explorer.andreschardong.workers.dev/">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <script>
     // Apply a saved theme before first paint so the page does not flash.
@@ -81,7 +83,15 @@
       </section>
 
       <aside class="station-card" id="station-panel" tabindex="-1" aria-live="polite" aria-label="Station details">
-        <div id="panel-empty"></div>
+        <div id="panel-empty">
+          <!-- In the HTML itself, so search engines and readers without JavaScript have something to read. -->
+          <section class="pane-section intro" aria-labelledby="intro-title">
+            <h2 id="intro-title">What IDF curves show</h2>
+            <p>An intensity-duration-frequency (IDF) curve gives the rainfall intensity expected at a place for a storm of a given duration and return period. Engineers use IDF curves to size storm sewers, culverts and stormwater ponds.</p>
+            <p>This explorer covers the short-duration rainfall IDF data that Environment and Climate Change Canada (ECCC) publishes for 751 stations across Canada, release 3.40: durations from 5 minutes to 24 hours and return periods from 2 to 200 years. Each station has its curves, tables, annual maxima, a design rainfall calculator, CSV and JSON downloads, and ECCC's own files.</p>
+            <p>It is an independent project, not affiliated with or endorsed by ECCC. The data comes from <a href="https://climate.weather.gc.ca/prods_servs/engineering_e.html" rel="noopener">ECCC's Engineering Climate Datasets</a>.</p>
+          </section>
+        </div>
         <div id="panel-station" hidden></div>
       </aside>
     </main>

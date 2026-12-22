@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eccc-idf-explorer.andreschardong.workers.dev/sitemap.xml

@@ -78,6 +78,9 @@ npx wrangler login      # once
 npm run deploy          # builds, then uploads site/dist
 ```
 
+The address is written in `site/index.html`, `site/public/sitemap.xml` and `site/public/robots.txt` for search engines.
+If it changes, change all three; `site/src/search-engines.test.ts` fails when they disagree.
+
 The settings are in [`site/wrangler.jsonc`](site/wrangler.jsonc) and the cache headers in
 [`site/public/_headers`](site/public/_headers).
 
